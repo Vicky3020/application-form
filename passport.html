@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>passport form</title>
+    <style>
+      .heads {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        background: #d8bebe;
+        text-align: center;
+      }
+      .para {
+        display: flex;
+        background: #d17171; 
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+      }
+
+      h4 {
+        margin: 5px;
+        padding: 5px;
+      }
+      h3 {
+        background: gray;
+      }
+      .p {
+        text-align: start;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="heads">
+      <center>
+        <form action=""></form>
+        <h1>PASSPORT APPLICATION FORM</h1>
+        <h2>Government of India, Ministry of External Affairs</h2>
+
+        <div class="para">
+          <p>
+            please read the passport information bookiet carefully before
+            filling the form. Furnising of information suppression of
+            information would lead to rejection of application and provide the
+            attract penal provisions as prescribed under the passport Act, 1967.
+            Please produce your original documents at the submissions of the
+            form. All fields marked with(*) are mandatory to fill.
+          </p>
+        </div>
+      </center>
+    </div>
+    <form>
+      <h3>Service Required</h3>
+      <table>
+        <tr>
+          <td>Applying for *</td>
+          <td><input type="text" size="40px" /></td>
+        </tr>
+        <tr>
+          <td>Type of Application *</td>
+          <td><input type="radio" name="hii" />Normal</td>
+          <td><input type="radio" name="hii" />Tatkaal</td>
+        </tr>
+        <tr>
+          <td>Type of Passport Booklet *</td>
+          <td><input type="radio" name="hello" />36 pages</td>
+          <td><input type="radio" name="hello" /> 60 pages</td>
+        </tr>
+        <tr>
+          <td>Validity Required</td>
+          <td><input type="radio" name="hai" />10 years</td>
+          <td><input type="radio" name="hai" /> up to age 18</td>
+          <td><input type="radio" name="hai" /> Not Applicable</td>
+        </tr>
+      </table>
+      <h3>Applicant Details</h3>
+      <h4>
+        Applicant's Given Name (Given Name means first name folloewd by middle
+        name (if ant))*
+      </h4>
+      <input type="text" size="60px" />
+      <h4>Surname</h4>
+      <input type="text" size="60px" />
+
+      <table>
+        <tr>
+          <td>Are you known by any other names(aliases)*</td>
+          <td><input type="radio" name="yes" /> Yes</td>
+          <td><input type="radio" name="yes" /> No</td>
+        </tr>
+        <tr>
+          <td>Have you ever changed your name ?*</td>
+          <td><input type="radio" name="no" /> Yes</td>
+          <td><input type="radio" name="no" /> No</td>
+        </tr>
+        <tr>
+          <td>Date of Birth</td>
+          <td><input type="date" /></td>
+        </tr>
+      </table>
+      <h3>Place of Birth</h3>
+
+      <table>
+        <tr>
+          <td>Village or Town or City*</td>
+          <td><input type="text" /></td>
+        </tr>
+
+        <tr>
+          <td>Country (If abroad)*</td>
+          <td><input type="text" placeholder="select" /></td>
+        </tr>
+        <tr>
+          <td>State (If in india)*</td>
+          <td><input type="text" placeholder="select" /></td>
+          <td>District(If in india)</td>
+          <td><input type="text" /></td>
+        </tr>
+        <tr>
+          <td>Gender*</td>
+          <td><input type="text" /></td>
+          <td>Marital Status*</td>
+          <td><input type="text" /></td>
+          <td>Citizenship of India by*</td>
+          <td><input type="text" /></td>
+        </tr>
+        <tr>
+          <td>PAN</td>
+          <td><input type="text" /></td>
+          <td>Voter Id</td>
+          <td><input type="text" /></td>
+        </tr>
+        <tr>
+          <td>Employment Type</td>
+          <td><input type="text" /></td>
+        </tr>
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quidem odio
+          at assumenda, dolorum quae optio rem soluta recusandae veniam vel.
+        </p>
+        <tr>
+          <td>Education Qualification</td>
+          <td><input type="text" /></td>
+          <td>Are you eligible Non ECR category</td>
+          <td><input type="text" /></td>
+        </tr>
+        <tr>
+          <td>visible Distingushing mark</td>
+          <td><input type="text" /></td>
+        </tr>
+      </table>
+      <h3>Family details</h3>
+    </form>
+    <form action="">
+      <h4>Father's Given Name</h4>
+      <input type="text" size="60px" />
+    </form>
+  </body>
+</html>
